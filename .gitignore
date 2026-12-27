@@ -1,0 +1,15 @@
+# Build artifacts
+/target/
+*.pdb
+*.exe
+
+# Local runtime config, user screenshot history, and crash logs (never commit personal data!)
+config.toml
+/history/
+*.log
+
+# IDE / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
